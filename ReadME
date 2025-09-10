@@ -1,0 +1,51 @@
+🔹 Array Methods
+
+- map 
+- filter
+- reduce
+- forEach
+- some / every
+- flat / flatMap
+- sort
+- includes / indexOf
+- find / findIndex
+
+🔹 String Methods
+
+- split
+- join
+- trim
+- substring / slice
+- replace
+- toLowerCase / toUpperCase
+
+🔹 Object Utilities
+
+- Object.keys
+- Object.values
+- Object.entries
+- Object.assign
+
+🔹 Math & Algorithms
+
+- Factorial
+- Fibonacci
+- Prime check
+- GCD/LCM (Euclidean algo)
+- Power function (Math.pow)
+- Random integer generator (Math.random)
+
+🔹 Asynchronous / Utility
+
+- Custom setTimeout (using while + Date.now)
+- Debounce / Throttle (important for frontend)
+- Custom Promise class → implement then, catch
+- Promise.all / Promise.race
+
+🔹 Data Structures (next level)
+
+- Stack (push/pop).
+- Queue (shift/unshift).
+- Linked List.
+- HashMap (object/Map simulation).
+- Binary Tree traversal (DFS, BFS).
